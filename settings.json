@@ -6,9 +6,9 @@
     "type": "offline"
   },
   "server": {
-    "ip": "Tusssiland.aternos.me",
-    "port": 37487,
-    "version": "",
+    "ip": "Putilaandia.aternos.me",
+    "port": 64947,
+    "version": "1.21.11",
     "try-creative": false
   },
   "position": {
@@ -27,8 +27,8 @@
       "sneak": true
     },
     "chat-messages": {
-      "enabled": true,
-      "repeat": true,
+      "enabled": false,
+      "repeat": false,
       "repeat-delay": 120,
       "messages": [
         "I'm a regular player",
@@ -45,7 +45,7 @@
     "enabled": true,
     "circle-walk": {
       "enabled": true,
-      "radius": 4,
+      "radius": 2,
       "speed": 3000
     },
     "look-around": {
